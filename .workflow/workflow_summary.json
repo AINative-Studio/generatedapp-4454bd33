@@ -1,0 +1,15 @@
+{
+  "workflow_id": "4454bd33-fb29-435b-b0ac-9ffc9916e85a",
+  "status": "in_progress",
+  "stages_completed": [
+    "requirements_analysis",
+    "architecture_design"
+  ],
+  "agent_assignments": {
+    "requirements_analysis": "architect_1",
+    "architecture_design": "architect_1"
+  },
+  "total_execution_time": 0.0,
+  "started_at": "2026-05-25T00:07:03.517314",
+  "completed_at": null
+}
